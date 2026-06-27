@@ -18,7 +18,7 @@ const CarCard: React.FC<CarCardProps> = ({car}) => {
         <p><strong>VIN:</strong> <span className="car-card_vin">{car.vin}</span></p>
       </div>
       <div className="car_card_footer">
-        <span className="car-card_id">ID: {String(car.id)}</span>
+        <span className="car_card_id">ID: {String(car.id)}</span>
       </div>
     </div>
   )
