@@ -15,9 +15,8 @@
     box-shadow: 0 8px 12px rgba(0, 0, 0, 0.1);
 }
 
-/* Styling specifically for class-based components to distinguish them visually */
 .car_card_class {
-    background-color: #f7efff; /* Subtle purple tone */
+    background-color: #f7efff;
 }
 
 .car_card_header h3 {

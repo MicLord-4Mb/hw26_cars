@@ -14,7 +14,7 @@ const App = () => {
       </header>
 
       <section className="app-section">
-        <h2>Functional Components (CarCard)</h2>
+        <h3>Functional Components (CarCard)</h3>
         <div className="app-content">
           {carsList.map((car) => (
             <CarCard key={`func-${car.serialNumber}`} car={car} />
@@ -23,7 +23,7 @@ const App = () => {
       </section>
 
       <section className="app-section">
-        <h2>Class Components (CarCardClass)</h2>
+        <h3>Class Components (CarCardClass)</h3>
         <div className="app-content">
           {carsList.map((car) => (
             <CarCardClass key={`class-${car.serialNumber}`} car={car} />
