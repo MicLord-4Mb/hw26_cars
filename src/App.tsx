@@ -2,6 +2,7 @@ import CarCard from "./ui/CarCard";
 import {useState} from "react";
 import {carsData} from "./core/mock_data";
 import {Car} from "./core/types";
+import "./app.css"
 
 const App = () => {
   const [cars] = useState<Car[]>(carsData)
