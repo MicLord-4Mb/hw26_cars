@@ -1,8 +1,14 @@
+import CarCard from "./ui/CarCard";
+
 const App = () => {
   return (
-    <div>
-      <h1>App</h1>
-      <p>Test page show.</p>
+    <div className="app-container">
+      <header className="app-header">
+        <h1>Cars showcase</h1>
+      </header>
+      <main className="app-content">
+        <CarCard />
+      </main>
     </div>
   )
 }
