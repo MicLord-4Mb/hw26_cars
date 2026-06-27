@@ -1,26 +1,28 @@
-import {Car} from "../core/types";
+import { Car } from "../core/types";
 import * as React from "react";
-import "./car_card.css"
+import "./car-card.css"
 
 interface CarCardProps {
   car: Car;
 }
 
-const CarCard: React.FC<CarCardProps> = ({car}) => {
+const CarCard: React.FC<CarCardProps> = ({ car }) => {
   return (
-    <div className="car_card">
-      <div className="car_car_header">
+    <div className="car-card">
+      <div className="car-card_header">
         <h3>{car.manufacturer}
-        <span className="car_card_model">{car.model}</span>
+          <span className="car-card_model">{car.model}</span>
         </h3>
       </div>
-      <div className="car_card_body">
+      <div className="car-card_body">
         <p><strong>Year:</strong> {car.year}</p>
         <p><strong>VIN:</strong> <span className="car-card_vin">{car.vin}</span></p>
       </div>
-      <div className="car_card_footer">
-        <span className="car_card_id">ID: {String(car.id)}</span>
-      </div>
+      {car.id !== undefined && (
+        <div className="car-card_footer">
+          <span className="car-card_id">ID: {String(car.id)}</span>
+        </div>
+      )}
     </div>
   )
 }

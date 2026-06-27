@@ -8,7 +8,8 @@ export function createCarID(id:number | string): CarID {
   return id as CarID;
 }
 
-export interface Car extends HasId<CarID> {
+export interface Car {
+  id?: CarID;
   vin: string;
   manufacturer: string;
   model: string;

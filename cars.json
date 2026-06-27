@@ -1,0 +1,62 @@
+[
+  {
+    "vin": "1HGCR2F8XHA000001",
+    "manufacturer": "Honda",
+    "model": "Accord",
+    "year": 2017
+  },
+  {
+    "vin": "5YJ3E1EAXJF000002",
+    "manufacturer": "Tesla",
+    "model": "Model 3",
+    "year": 2021
+  },
+  {
+    "vin": "WBA3A5C5XFK000003",
+    "manufacturer": "BMW",
+    "model": "3 Series",
+    "year": 2019
+  },
+  {
+    "vin": "JM1KE1DYXG0000004",
+    "manufacturer": "Mazda",
+    "model": "CX-5",
+    "year": 2020
+  },
+  {
+    "vin": "1FA6P8CF0H0000005",
+    "manufacturer": "Ford",
+    "model": "Mustang",
+    "year": 2018
+  },
+  {
+    "vin": "WAUZZZGY1K0000006",
+    "manufacturer": "Audi",
+    "model": "Q5",
+    "year": 2022
+  },
+  {
+    "vin": "SADHF34C2J0000007",
+    "manufacturer": "Jaguar",
+    "model": "F-Type",
+    "year": 2021
+  },
+  {
+    "vin": "KMHD851H8K0000008",
+    "manufacturer": "Hyundai",
+    "model": "Elantra",
+    "year": 2019
+  },
+  {
+    "vin": "WP0AB2A92L0000009",
+    "manufacturer": "Porsche",
+    "model": "911 Carrera",
+    "year": 2023
+  },
+  {
+    "vin": "SALWR2V43M0000010",
+    "manufacturer": "Land Rover",
+    "model": "Range Rover Sport",
+    "year": 2020
+  }
+]
