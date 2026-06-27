@@ -1,8 +1,15 @@
 import http from "http";
 import https from "https";
+import process from "process";
 
-const PORT = 8003;
-const TARGET_URL = "https://carapi.app/api/models/v2";
+try {
+  process.loadEnvFile();
+} catch (e) {
+  // Ignore if .env doesn't exist
+}
+
+const PORT = process.env.PROXY_PORT || 8003;
+const TARGET_URL = process.env.PROXY_TARGET_URL || "https://carapi.app/api/models/v2";
 
 const server = http.createServer((req, res) => {
   // Set CORS headers

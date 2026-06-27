@@ -14,9 +14,15 @@ export class LocalJsonCarService implements ICarService {
   }
 }
 
+interface CarApiItemDTO {
+  id: number | string;
+  make: string;
+  name: string;
+}
+
 export class HttpApiCarService implements ICarService {
   constructor(
-    private apiUrl: string = "http://localhost:8003"
+    private apiUrl: string = process.env.API_URL || "http://localhost:8003"
   ) { }
 
   async getCars(): Promise<Car[]> {
@@ -28,12 +34,12 @@ export class HttpApiCarService implements ICarService {
     if (!result || !Array.isArray(result.data)) {
       throw new Error("Invalid API response format");
     }
-    return result.data.map((item: any) => ({
+    return result.data.map((item: CarApiItemDTO) => ({
       id: createCarID(item.id),
       vin: `VIN-${item.make.replace(/[^a-zA-Z0-9]/g, "").toUpperCase()}-${item.id}`,
       manufacturer: item.make,
       model: item.name,
-      year: 2015 + (item.id % 10)
+      year: 2015 + (Number(item.id) % 10)
     }));
   }
 }

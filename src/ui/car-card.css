@@ -1,8 +1,8 @@
 .car-card {
-    border: 1px solid #e0e0e0;
+    border: 1px solid var(--color-border);
     border-radius: 8px;
     padding: 16px;
-    background-color: #effffd;
+    background-color: var(--color-surface);
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
     display: flex;
@@ -15,39 +15,39 @@
     box-shadow: 0 8px 12px rgba(0, 0, 0, 0.1);
 }
 
-.car-card_header h3 {
+.car-card__header h3 {
     margin: 0 0 12px 0;
     font-size: 1.25rem;
-    color: #333333;
+    color: var(--color-text-main);
 }
 
-.car-card_model {
-    color: #0070f3;
+.car-card__model {
+    color: var(--color-primary);
     padding: 0 5px 0 5px;
 }
 
-.car-card_body p {
+.car-card__body p {
     margin: 6px 0;
     font-size: 0.95rem;
-    color: #555555;
+    color: var(--color-text-secondary);
 }
 
-.car-card_vin {
+.car-card__vin {
     font-family: 'Courier New', Courier, monospace;
-    background-color: #f4f4f4;
+    background-color: var(--color-surface-hover);
     padding: 2px 6px;
     border-radius: 4px;
     font-size: 0.85rem;
 }
 
-.car-card_footer {
+.car-card__footer {
     margin-top: 16px;
-    border-top: 1px solid #f0f0f0;
+    border-top: 1px solid var(--color-border-light);
     padding-top: 8px;
     text-align: right;
 }
 
-.car-card_id {
+.car-card__id {
     font-size: 0.75rem;
-    color: #999999;
+    color: var(--color-text-muted);
 }

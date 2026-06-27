@@ -8,8 +8,8 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "start": "esbuild src/main.tsx --bundle --outfile=dist/main.js --watch --sourcemap --servedir=. --serve=8002",
-    "build": "esbuild src/main.tsx --bundle --minify --outfile=dist/main.js",
+    "start": "node build.mjs --watch",
+    "build": "node build.mjs",
     "check": "tsc --noEmit"
   },
   "dependencies": {
