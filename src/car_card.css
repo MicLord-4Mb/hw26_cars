@@ -15,6 +15,11 @@
     box-shadow: 0 8px 12px rgba(0, 0, 0, 0.1);
 }
 
+/* Styling specifically for class-based components to distinguish them visually */
+.car_card_class {
+    background-color: #f7efff; /* Subtle purple tone */
+}
+
 .car_card_header h3 {
     margin: 0 0 12px 0;
     font-size: 1.25rem;
@@ -47,7 +52,11 @@
     text-align: right;
 }
 
-.car_card_id {
+.car_card_class_badge {
     font-size: 0.75rem;
-    color: #999999;
+    color: #8a2be2;
+    background-color: #efe0ff;
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-weight: 600;
 }
