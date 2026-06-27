@@ -1,0 +1,25 @@
+{
+  "name": "hw26_cars",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Homework for the course Full Stack Development. Task: create react app witch show card's of cars",
+  "license": "ISC",
+  "author": "4Mb",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "esbuild src/main.tsx --bundle --outfile=dist/main.js --watch --sourcemap --servedir=. --serve=8002",
+    "build": "esbuild src/main.tsx --bundle --minify --outfile=dist/main.js",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.0"
+  }
+}
