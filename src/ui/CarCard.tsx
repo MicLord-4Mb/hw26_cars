@@ -1,5 +1,6 @@
 import {Car} from "../core/types";
 import * as React from "react";
+import "./car_card.css"
 
 interface CarCardProps {
   car: Car;

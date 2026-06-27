@@ -1,0 +1,52 @@
+.car_card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 16px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.car_card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.1);
+}
+
+.car-card_header h3 {
+    margin: 0 0 12px 0;
+    font-size: 1.25rem;
+    color: #333333;
+}
+
+.car_card_model {
+    color: #0070f3;
+}
+
+.car_card_body p {
+    margin: 6px 0;
+    font-size: 0.95rem;
+    color: #555555;
+}
+
+.car_card_vin {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #f4f4f4;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+.car_card_footer {
+    margin-top: 16px;
+    border-top: 1px solid #f0f0f0;
+    padding-top: 8px;
+    text-align: right;
+}
+
+.car_card_id {
+    font-size: 0.75rem;
+    color: #999999;
+}
